@@ -1,5 +1,7 @@
 # Reyaa Divakar — Interactive Portfolio
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 An interactive portfolio built around a 3D workshop. Explore mechanical engineering, robotics, education, and creative work through a room that responds to the seasons.
 
 **Live portfolio:** [reyaadivakar.com](https://reyaadivakar.com)
