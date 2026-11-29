@@ -1,0 +1,25 @@
+{
+  "name": "Reyaa Divakar | Robotics & Mechanical Engineering",
+  "short_name": "Reyaa Divakar",
+  "description": "Explore Reyaa Divakar's portfolio of robotics, mechanical engineering, creative projects, and research.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1a1a1a",
+  "background_color": "#1a1a1a",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
