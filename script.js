@@ -65,7 +65,7 @@ const D = {
     cards: [
       ['Creative Cloudz', 'Main content channel covering humor, creative digital media, art, and tech.', 'MAIN CHANNEL', '', 'https://www.youtube.com/@CreativeCloudz1k'],
       ['Creative Cloudz Tamil', 'Tamil content channel for creative digital media and storytelling.', 'TAMIL CHANNEL', '', 'https://www.youtube.com/@CreativeCloudzTamil1B'],
-      ['TSA Digital Video', '1st Place District Conference award for Digital Video Production.', 'AWARDS']
+      ['TSA Digital Video', '1st Place District Conference award for Digital Video Production.', 'AWARDS', '', 'https://youtube.com/playlist?list=PLJvuaQXk3WJE&si=jEG5CC6hxkPW-sRD']
     ],
     link: ['Visit My Main Channel', 'https://www.youtube.com/@CreativeCloudz1k']
   },
@@ -95,7 +95,7 @@ const D = {
     ],
     buttons: [
       ['GitHub', 'https://github.com/Cloudie-Rey'],
-      ['LinkedIn', 'https://linkedin.com/in/reyaa-divakar']
+      ['LinkedIn', 'https://www.linkedin.com/in/reyaa-divakar/']
     ]
   }
 };
